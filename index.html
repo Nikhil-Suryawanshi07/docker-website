@@ -1,9 +1,217 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>DevOps Project</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sun The Salon</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#f8f8f8;
+            color:#333;
+        }
+
+        header{
+            background:black;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        header h1{
+            font-size:40px;
+        }
+
+        nav{
+            margin-top:10px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-size:18px;
+        }
+
+        .hero{
+            height:90vh;
+            background:url('https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?q=80&w=1400&auto=format&fit=crop') center/cover;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            color:white;
+            text-align:center;
+        }
+
+        .hero-content{
+            background:rgba(0,0,0,0.6);
+            padding:40px;
+            border-radius:10px;
+        }
+
+        .hero h2{
+            font-size:50px;
+            margin-bottom:15px;
+        }
+
+        .hero p{
+            font-size:20px;
+            margin-bottom:20px;
+        }
+
+        .btn{
+            padding:12px 25px;
+            background:#ff9800;
+            color:white;
+            text-decoration:none;
+            border-radius:5px;
+            font-size:18px;
+        }
+
+        section{
+            padding:60px 10%;
+        }
+
+        .section-title{
+            text-align:center;
+            font-size:35px;
+            margin-bottom:40px;
+        }
+
+        .services{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+        }
+
+        .service-box{
+            background:white;
+            padding:30px;
+            border-radius:10px;
+            text-align:center;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .service-box h3{
+            margin-bottom:15px;
+            color:#ff9800;
+        }
+
+        .about{
+            text-align:center;
+            line-height:1.8;
+            font-size:18px;
+        }
+
+        .contact{
+            background:black;
+            color:white;
+            text-align:center;
+        }
+
+        .contact p{
+            margin:10px 0;
+            font-size:18px;
+        }
+
+        footer{
+            background:#111;
+            color:white;
+            text-align:center;
+            padding:15px;
+        }
+
+    </style>
 </head>
+
 <body>
-    <h1>Hello from Jenkins CI/CD</h1>
+
+    <header>
+        <h1>Sun The Salon</h1>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Services</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <div class="hero-content">
+            <h2>Luxury Hair & Beauty Salon</h2>
+            <p>Style • Beauty • Confidence</p>
+
+            <a href="#" class="btn">Book Appointment</a>
+        </div>
+    </div>
+
+    <section>
+
+        <h2 class="section-title">Our Services</h2>
+
+        <div class="services">
+
+            <div class="service-box">
+                <h3>Hair Cut</h3>
+                <p>Professional hair styling and trendy cuts.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Hair Coloring</h3>
+                <p>Premium hair coloring with modern shades.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Facial</h3>
+                <p>Glow and refresh your skin naturally.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Makeup</h3>
+                <p>Bridal and party makeup by professionals.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section>
+
+        <h2 class="section-title">About Us</h2>
+
+        <div class="about">
+            <p>
+                Welcome to Sun The Salon — your destination for premium beauty
+                and grooming services. We provide professional hair styling,
+                makeup, skincare, and beauty treatments to help you look and
+                feel your best.
+            </p>
+        </div>
+
+    </section>
+
+    <section class="contact">
+
+        <h2 class="section-title">Contact Us</h2>
+
+        <p>📍 Nagpur, Maharashtra</p>
+        <p>📞 +91 9876543210</p>
+        <p>📧 sunthesalon@gmail.com</p>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Sun The Salon | All Rights Reserved</p>
+    </footer>
+
 </body>
 </html>
